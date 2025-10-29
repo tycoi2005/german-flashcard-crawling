@@ -82,7 +82,7 @@ def crawl_all():
             all_cards.append(c)
         time.sleep(1)  # polite delay
     # Save to JSON
-    with open("german_flashcards.json", "w", encoding="utf-8") as f:
+    with open("data/german_flashcards.json", "w", encoding="utf-8") as f:
         json.dump(all_cards, f, ensure_ascii=False, indent=2)
     print("Done. Total flashcards:", len(all_cards))
 
