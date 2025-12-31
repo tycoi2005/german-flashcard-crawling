@@ -935,6 +935,18 @@
     "images/German Summer Flashcards/1f384.svg": "der Weihnachtsba- um",
     "images/German Summer Flashcards/1f30a.svg": "die Wellen"
   },
+  "categories": [
+    "German Action Verbs Flashcards",
+    "German Animals Flashcards",
+    "German Feelings Flashcards",
+    "German Food & Drinks Flashcards",
+    "German Parts of the Body Flashcards",
+    "German Fruit Flashcards",
+    "German Fall / Autumn Flashcards",
+    "German Vegetables Flashcards",
+    "German Farm Animals Flashcards",
+    "German Summer Flashcards"
+  ],
   "German Action Verbs Flashcards": {
     "Basketball spielen": "images/German Action Verbs Flashcards/26f9-1f3fd-200d-2640-fe0f.svg",
     "ein Selfie machen": "images/German Action Verbs Flashcards/1f933-1f3ff.svg",
